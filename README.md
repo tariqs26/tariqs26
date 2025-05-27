@@ -1,6 +1,6 @@
 # Hi, I’m Saad
 
-💼 I'm a Full Stack developer
+💼 I'm a Full Stack developer\
 🎓 Computer Science graduate from McMaster University\
 📫 Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/saad-tariq-ca/)\
 💬 Ask me about anything related to web development and building PCs
